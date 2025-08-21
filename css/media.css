@@ -1,0 +1,145 @@
+/* sm */
+@media screen and (min-width: 576px) {
+    .header-content .btn-container{
+        flex-direction: row;
+        gap: 40px;
+    }
+    .subscription .email{
+        gap: 5px;
+    }
+    .subscription .email input{
+        width: calc(100% - 115px);
+    }
+    .subscription .email button{
+        padding-inline: 10px;
+        width:110px;
+    }
+}
+
+/* md */
+@media screen and (min-width: 768px) {
+    .container{
+        max-width: 720px;
+    }
+    .chef-card{
+       width: calc((100% - 30px) / 2);
+    }
+    .gallery .picture{
+        width: calc((100% - 20px) / 2);
+    }
+    #gallery-section .gallery{
+        height: 1405px;
+    }
+    .contact-details .card{
+        width: calc((100% - 20px) / 2);
+    }
+    .about,
+    .contact{
+    width: calc((100% - 20px) / 2);
+    }
+    .about{
+        order: 1;
+    }
+    .contact{
+        order: 2;
+    }
+    .subscription{
+        order: 3;
+    }
+
+}
+
+/* lg */
+@media screen and (min-width: 1024px) {
+    .container{
+        max-width: 960px;
+    }
+    #header .container{
+        flex-direction: row;
+    }
+    #header .container > div{
+        width: 40%;
+    }
+    .header-content{
+        text-align: start;
+    }
+    .header-content .btn-container{
+        justify-content: flex-start;
+    }
+    .chef-card{
+        width: calc((100% - 60px) / 3);
+    }
+    #gallery-section .gallery{
+        height: 845px;
+    }
+    .gallery .picture{
+        width: calc((100% - 40px) / 3);
+    }
+    .gallery .image1{
+    order: 1;
+    }
+    .gallery .image2{
+        order: 5;
+    }
+    .gallery .image3{
+        order: 2;
+    }
+    .gallery .image4{
+        order: 4;
+    }
+    .gallery .image5{
+        order: 3;
+    }
+    .gallery .image6{
+        order: 6;
+    }
+    .gallery .image7{
+        order: 7;
+    }
+    #contact-section form .inputs input.vip{
+        width: calc((100% - 15px) / 2);
+    }
+}
+/* xl */
+@media screen and (min-width: 1280px) {
+    .container{
+        max-width: 1140px;
+    }
+    #nav-bar h1{
+        order: 1;
+    }
+    #nav-bar ul.nav-links{
+        position: static;
+        flex-direction: row;
+        transition: color 400ms;
+        order: 2;
+        height: fit-content;
+        gap: 15px;
+    }
+    #nav-bar .mode-container{
+        margin: 0;
+        order: 3;
+    }
+    #nav-bar label.open, #nav-bar label.close{
+        display: none;
+    }
+    #gallery-section .gallery{
+        height: 1000px;
+    }
+    .about,
+    .contact{
+        width: calc((100% - 40px) / 4);
+    }
+    .subscription{
+        width: calc((100% - 40px) / 2);
+    }
+    .about{
+        order: 1;
+    }
+    .contact{
+        order: 3;
+    }
+    .subscription{
+        order: 2;
+    }
+}
